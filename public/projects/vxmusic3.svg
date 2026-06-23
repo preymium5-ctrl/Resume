@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 667" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c0714" />
+      <stop offset="100%" stop-color="#050609" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="375" height="667" fill="url(#bgGrad)" />
+
+  <!-- Header -->
+  <g transform="translate(16, 20)">
+    <path d="M12 4 L4 12 L12 20" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="171.5" y="15" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Save Your Tears - Lyrics</text>
+  </g>
+
+  <!-- Lyrics Container -->
+  <g transform="translate(24, 80)">
+    <!-- Line 1 -->
+    <text x="0" y="40" fill="#ffffff" fill-opacity="0.3" font-family="'Poppins', sans-serif" font-size="18" font-weight="semibold">I saw you dancing</text>
+    <text x="0" y="65" fill="#ffffff" fill-opacity="0.3" font-family="'Poppins', sans-serif" font-size="18" font-weight="semibold">in a crowded room</text>
+
+    <!-- Line 2 -->
+    <text x="0" y="120" fill="#ffffff" fill-opacity="0.3" font-family="'Poppins', sans-serif" font-size="18" font-weight="semibold">You look so happy</text>
+    <text x="0" y="145" fill="#ffffff" fill-opacity="0.3" font-family="'Poppins', sans-serif" font-size="18" font-weight="semibold">when I'm not with you</text>
+
+    <!-- Line 3 (Active & Glowing) -->
+    <g filter="url(#glow)">
+      <text x="0" y="210" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="24" font-weight="900" letter-spacing="-0.5">But then you saw me,</text>
+      <text x="0" y="242" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="24" font-weight="900" letter-spacing="-0.5">caught you by surprise</text>
+    </g>
+
+    <!-- Line 4 -->
+    <text x="0" y="310" fill="#ffffff" fill-opacity="0.3" font-family="'Poppins', sans-serif" font-size="18" font-weight="semibold">A single teardrop</text>
+    <text x="0" y="335" fill="#ffffff" fill-opacity="0.3" font-family="'Poppins', sans-serif" font-size="18" font-weight="semibold">falling from your eye</text>
+
+    <!-- Line 5 -->
+    <text x="0" y="390" fill="#ffffff" fill-opacity="0.3" font-family="'Poppins', sans-serif" font-size="18" font-weight="semibold">I don't know why</text>
+    <text x="0" y="415" fill="#ffffff" fill-opacity="0.3" font-family="'Poppins', sans-serif" font-size="18" font-weight="semibold">I run away...</text>
+  </g>
+
+  <!-- Mini Player Bar at Bottom -->
+  <g transform="translate(0, 597)">
+    <rect width="375" height="70" fill="#0c0714" />
+    <line x1="0" y1="0" x2="375" y2="0" stroke="#ffffff" stroke-opacity="0.08" />
+
+    <!-- Progress bar on top of mini-player -->
+    <line x1="0" y1="0" x2="375" y2="0" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2" />
+    <line x1="0" y1="0" x2="160" y2="0" stroke="#ff003c" stroke-width="2" />
+
+    <g transform="translate(16, 12)">
+      <!-- Thumbnail -->
+      <rect width="40" height="40" rx="4" fill="#ff3366" />
+      <text x="52" y="18" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="12" font-weight="bold">Save Your Tears</text>
+      <text x="52" y="32" fill="#aaaaaa" font-family="'Poppins', sans-serif" font-size="10">The Weeknd</text>
+
+      <!-- Play/Pause -->
+      <circle cx="280" cy="20" r="14" stroke="#ffffff" stroke-width="1.5" fill="none" />
+      <rect x="276" y="14" width="3" height="12" fill="#ffffff" />
+      <rect x="281" y="14" width="3" height="12" fill="#ffffff" />
+
+      <!-- Next -->
+      <g transform="translate(315, 10)">
+        <path d="M2 2 L10 8 L2 14 Z" fill="#ffffff" />
+        <line x1="10" y1="2" x2="10" y2="14" stroke="#ffffff" stroke-width="2" />
+      </g>
+    </g>
+  </g>
+</svg>

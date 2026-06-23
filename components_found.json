@@ -1,0 +1,8 @@
+{
+  "JE": [
+    {
+      "index": 4709,
+      "snippet": "return x.useEffect(()=>{i&&Date.now()-s>1e3&&o(e)},[i,o,s,e]),{ref:r}}const JE=()=>{const{ref:e}=QE(\"Projects\",.25),{language:t}=Zo(),n=x.useRef(null),r=x.useRef(null),i=x.useRef(null),o=S0.filter(c=>c.category===\"web\"),s=S0.filter(c=>c.category===\"mobile\"),a=c=>{if(typeof c.icon==\"function\"){const u=c.icon,d=c.color||\"#ffffff\""
+    }
+  ]
+}

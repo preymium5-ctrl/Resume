@@ -1,0 +1,314 @@
+[
+  {
+    "index": 348,
+    "content": "return ce({},t,{value:void 0,defaultValue:void 0,children:\"\"+e._wrapperState.initialValue})}function Jf(e,t){var n=t.value"
+  },
+  {
+    "index": 368,
+    "content": "n===\"float\"&&(n=\"cssFloat\"),r?e.setProperty(n,i):e[n]=i}}var L4=ce({menuitem:!0},{area:!0,base:!0,br:!0,col:!0,embed:!0,hr:!0,img:!0,input:!0,keygen:!0,link:!0,meta:!0,param:!0,source:!0,track:!0,wbr:!0})"
+  },
+  {
+    "index": 1173,
+    "content": "if((a=s)||(a=e!==null&&e.memoizedState===null?!1:(i&2)!==0),a?(o=!0,t.flags&=-129):(e===null||e.memoizedState!==null)&&(i|=1),te(se,i&1),e===null)return gu(t),e=t.memoizedState,e!==null&&(e=e.dehydrated,e!==null)?(t.mode&1?e.data===\"$!\"?t.lanes=8:t.lanes=1073741824:t.lanes=1,null):(s=r.children,e=r.fallback,o?(r=t.mode,o=t.child,s={mode:\"hidden\",children:s},!(r&1)&&o!==null?(o.childLanes=0,o.pendingProps=s):o=cl(s,r,0,null),e=fr(e,r,n,null),o.return=t,e.return=t,o.sibling=e,t.child=o,t.child.memoizedState=Cu(n),t.memoizedState=Eu,e):Yd(t,s))"
+  },
+  {
+    "index": 1177,
+    "content": "return!(s&1)&&t.child!==i?(r=t.child,r.childLanes=0,r.pendingProps=l,t.deletions=null):(r=In(i,l),r.subtreeFlags=i.subtreeFlags&14680064),a!==null?o=In(a,o):(o=fr(o,s,n,null),o.flags|=2),o.return=t,r.return=t,r.sibling=o,t.child=r,r=o,o=t.child,s=e.child.memoizedState,s=s===null?Cu(n):{baseLanes:s.baseLanes|n,cachePool:null,transitions:s.transitions},o.memoizedState=s,o.childLanes=e.childLanes&~n,t.memoizedState=Eu,r}return o=e.child,e=o.sibling,r=In(o,{mode:\"visible\",children:r.children}),!(t.mode&1)&&(r.lanes=n),r.return=t,r.sibling=null,e!==null&&(n=t.deletions,n===null?(t.deletions=[e],t.flags|=16):n.push(e)),t.child=r,t.memoizedState=null,r}function Yd(e,t){return t=cl({mode:\"visible\",children:t},e.mode,0,null),t.return=e,e.child=t}function Ps(e,t,n,r){return r!==null&&zd(r),gi(t,e.child,null,n),e=Yd(t,t.pendingProps.children),e.flags|=2,t.memoizedState=null,e}function Z5(e,t,n,r,i,o,s){if(n)return t.flags&256?(t.flags&=-257,r=ic(Error(I(422))),Ps(e,t,s,r)):t.memoizedState!==null?(t.child=e.child,t.flags|=128,null):(o=r.fallback,i=t.mode,r=cl({mode:\"visible\",children:r.children},i,0,null),o=fr(o,i,s,null),o.flags|=2,r.return=t,o.return=t,r.sibling=o,t.child=r,t.mode&1&&gi(t,e.child,null,s),t.child.memoizedState=Cu(s),t.memoizedState=Eu,o)"
+  },
+  {
+    "index": 1942,
+    "content": "break e}throw Error(I(130,e==null?e:typeof e,\"\"))}return t=dt(s,n,t,i),t.elementType=e,t.type=r,t.lanes=o,t}function fr(e,t,n,r){return e=dt(7,e,r,t),e.lanes=n,e}function cl(e,t,n,r){return e=dt(22,e,r,t),e.elementType=kh,e.lanes=n,e.stateNode={isHidden:!1},e}function sc(e,t,n){return e=dt(6,e,null,t),e.lanes=n,e}function ac(e,t,n){return t=dt(4,e.children!==null?e.children:[],e.key,t),t.lanes=n,t.stateNode={containerInfo:e.containerInfo,pendingChildren:null,implementation:e.implementation},t}function gv(e,t,n,r,i){this.tag=t,this.containerInfo=e,this.finishedWork=this.pingCache=this.current=this.pendingChildren=null,this.timeoutHandle=-1,this.callbackNode=this.pendingContext=this.context=null,this.callbackPriority=0,this.eventTimes=Bl(0),this.expirationTimes=Bl(-1),this.entangledLanes=this.finishedLanes=this.mutableReadLanes=this.expiredLanes=this.pingedLanes=this.suspendedLanes=this.pendingLanes=0,this.entanglements=Bl(0),this.identifierPrefix=r,this.onRecoverableError=i,this.mutableSourceEagerHydrationData=null}function nf(e,t,n,r,i,o,s,a,l){return e=new gv(e,t,n,a,l),t===1?(t=1,o===!0&&(t|=8)):t=0,o=dt(3,null,null,t),e.current=o,o.stateNode=e,o.memoizedState={element:r,isDehydrated:n,cache:null,transitions:null,pendingSuspenseBoundaries:null},Vd(o),e}function vv(e,t,n){var r=3<arguments.length&&arguments[3]!==void 0?arguments[3]:null"
+  },
+  {
+    "index": 1943,
+    "content": "return{$$typeof:Br,key:r==null?null:\"\"+r,children:e,containerInfo:t,implementation:n}}function w2(e){if(!e)return Bn"
+  },
+  {
+    "index": 2132,
+    "content": "n+=1)if(e[n][t])return!0}return!1},Dv=e=>({baseTag:Iv([\"href\"],e),bodyAttributes:cc(\"bodyAttributes\",e),defer:ui(e,ci.DEFER),encode:ui(e,ci.ENCODE_SPECIAL_CHARACTERS),htmlAttributes:cc(\"htmlAttributes\",e),linkTags:Gi(\"link\",[\"rel\",\"href\"],e),metaTags:Gi(\"meta\",[\"name\",\"charset\",\"http-equiv\",\"property\",\"itemprop\"],e),noscriptTags:Gi(\"noscript\",[\"innerHTML\"],e),onChangeClientState:zv(e),scriptTags:Gi(\"script\",[\"src\",\"innerHTML\"],e),styleTags:Gi(\"style\",[\"cssText\"],e),title:_v(e),titleAttributes:cc(\"titleAttributes\",e),prioritizeSeoTags:jv(e,ci.PRIORITIZE_SEO_TAGS)}),b2=e=>Array.isArray(e)?e.join(\"\"):e,Vv=(e,t)=>{const n=Object.keys(e)"
+  },
+  {
+    "index": 2153,
+    "content": "return{priorityMethods:{toComponent:()=>[...ta(\"meta\",i.priority),...ta(\"link\",o.priority),...ta(\"script\",s.priority)],toString:()=>`${st(\"meta\",i.priority,r)} ${st(\"link\",o.priority,r)} ${st(\"script\",s.priority,r)}`},metaTags:i.default,linkTags:o.default,scriptTags:s.default}},Wv=e=>{const{baseTag:t,bodyAttributes:n,encode:r=!0,htmlAttributes:i,noscriptTags:o,styleTags:s,title:a=\"\",titleAttributes:l,prioritizeSeoTags:c}=e"
+  },
+  {
+    "index": 2155,
+    "content": "return c&&({priorityMethods:p,linkTags:u,metaTags:d,scriptTags:h}=Uv(e)),{priority:p,base:st(\"base\",t,r),bodyAttributes:st(\"bodyAttributes\",n,r),htmlAttributes:st(\"htmlAttributes\",i,r),link:st(\"link\",u,r),meta:st(\"meta\",d,r),noscript:st(\"noscript\",o,r),script:st(\"script\",h,r),style:st(\"style\",s,r),title:st(\"title\",{title:a,titleAttributes:l},r)}},Iu=Wv,Ms=[],af=!!(typeof window<\"u\"&&window.document&&window.document.createElement),Nu=class{constructor(e,t){Ut(this,\"instances\",[])"
+  },
+  {
+    "index": 2160,
+    "content": "this.context=e,this.canUseDOM=t||!1,t||(e.helmet=Iu({baseTag:[],bodyAttributes:{},encodeSpecialCharacters:!0,htmlAttributes:{},linkTags:[],metaTags:[],noscriptTags:[],scriptTags:[],styleTags:[],title:\"\",titleAttributes:{}}))}},Gv=parseInt(N.version.split(\".\")[0],10),ju=Gv>=19,Kv={},L2=N.createContext(Kv),fi,A2=(fi=class extends x.Component{constructor(n){super(n)"
+  },
+  {
+    "index": 2178,
+    "content": "i.length===o.length?n.removeAttribute(St):n.getAttribute(St)!==s.join(\",\")&&n.setAttribute(St,s.join(\",\"))},Yv=(e,t)=>{typeof e<\"u\"&&document.title!==e&&(document.title=b2(e)),Du(\"title\",t)},n0=(e,t)=>{const{baseTag:n,bodyAttributes:r,htmlAttributes:i,linkTags:o,metaTags:s,noscriptTags:a,onChangeClientState:l,scriptTags:c,styleTags:u,title:d,titleAttributes:h}=e"
+  },
+  {
+    "index": 2204,
+    "content": "e!==-1&&na.splice(e,1),dc()}resolveTitle(){const{title:e,titleTemplate:t,defaultTitle:n}=this.props"
+  },
+  {
+    "index": 2226,
+    "content": "const{children:i,...o}=r.props,s=Object.keys(o).reduce((l,c)=>(l[C2[c]||c]=o[c],l),{})"
+  },
+  {
+    "index": 2233,
+    "content": "break}}),this.mapArrayTypeChildrenToProps(n,t)}render(){const{children:e,...t}=this.props"
+  },
+  {
+    "index": 2374,
+    "content": "class Oy extends x.Component{constructor(t){super(t),this.state={location:t.location,revalidation:t.revalidation,error:t.error}}static getDerivedStateFromError(t){return{error:t}}static getDerivedStateFromProps(t,n){return n.location!==t.location||n.revalidation!==\"idle\"&&t.revalidation===\"idle\"?{error:t.error,location:t.location,revalidation:t.revalidation}:{error:t.error||n.error,location:n.location,revalidation:t.revalidation||n.revalidation}}componentDidCatch(t,n){console.error(\"React Router caught the following error during render\",t,n)}render(){return this.state.error?x.createElement(kr.Provider,{value:this.props.routeContext},x.createElement(N2.Provider,{value:this.state.error,children:this.props.component})):this.props.children}}function Ry(e){let{routeContext:t,match:n,children:r}=e,i=x.useContext(uf)"
+  },
+  {
+    "index": 2383,
+    "content": "return u?v=d:l.route.Component?v=x.createElement(l.route.Component,null):l.route.element?v=l.route.element:v=a,x.createElement(Ry,{match:l,routeContext:{outlet:a,matches:h,isDataRoute:n!=null},children:v})}"
+  },
+  {
+    "index": 2384,
+    "content": "return n&&(l.route.ErrorBoundary||l.route.errorElement||c===0)?x.createElement(Oy,{location:n.location,revalidation:n.revalidation,component:d,error:u,children:p(),routeContext:{outlet:null,matches:h,isDataRoute:!0}}):p()},null)}var D2=function(e){return e.UseBlocker=\"useBlocker\",e.UseRevalidator=\"useRevalidator\",e.UseNavigateStable=\"useNavigate\",e}(D2||{}),Na=function(e){return e.UseBlocker=\"useBlocker\",e.UseLoaderData=\"useLoaderData\",e.UseActionData=\"useActionData\",e.UseRouteError=\"useRouteError\",e.UseNavigation=\"useNavigation\",e.UseRouteLoaderData=\"useRouteLoaderData\",e.UseMatches=\"useMatches\",e.UseRevalidator=\"useRevalidator\",e.UseNavigateStable=\"useNavigate\",e.UseRouteId=\"useRouteId\",e}(Na||{})"
+  },
+  {
+    "index": 2392,
+    "content": "return j2(()=>{n.current=!0}),x.useCallback(function(i,o){o===void 0&&(o={}),n.current&&(typeof i==\"number\"?e.navigate(i):e.navigate(i,Ia({fromRouteId:t},o)))},[e,t])}function ra(e){ge(!1)}function Vy(e){let{basename:t=\"/\",children:n=null,location:r,navigationType:i=bn.Pop,navigator:o,static:s=!1}=e"
+  },
+  {
+    "index": 2398,
+    "content": "return v==null?null:x.createElement(Pr.Provider,{value:l},x.createElement(ml.Provider,{children:n,value:v}))}function Fy(e){let{children:t,location:n}=e"
+  },
+  {
+    "index": 2425,
+    "content": "function Gy(e){let{basename:t,children:n,future:r,window:i}=e,o=x.useRef()"
+  },
+  {
+    "index": 2428,
+    "content": "return x.useLayoutEffect(()=>s.listen(u),[s,u]),x.createElement(Vy,{basename:t,children:n,location:a.location,navigationType:a.action,navigator:s})}const Ky=typeof window<\"u\"&&typeof window.document<\"u\"&&typeof window.document.createElement<\"u\",Yy=/^(?:[a-z][a-z0-9+.-]*:|\\/\\/)/i,B2=x.forwardRef(function(t,n){let{onClick:r,relative:i,reloadDocument:o,replace:s,state:a,target:l,to:c,preventScrollReset:u}=t,d=F2(t,Hy),{basename:h}=x.useContext(Pr),p,v=!1"
+  },
+  {
+    "index": 2431,
+    "content": "function g(f){r&&r(f),f.defaultPrevented||S(f)}return x.createElement(\"a\",ja({},d,{href:p||y,onClick:v||o?r:g,ref:n,target:l}))}),Xy=x.forwardRef(function(t,n){let{\"aria-current\":r=\"page\",caseSensitive:i=!1,className:o=\"\",end:s=!1,style:a,to:l,children:c}=t,u=F2(t,Uy),d=df(l,{relative:u.relative}),h=Lr(),p=x.useContext(I2),{navigator:v}=x.useContext(Pr),y=v.encodeLocation?v.encodeLocation(d).pathname:d.pathname,S=h.pathname,g=p&&p.navigation&&p.navigation.location?p.navigation.location.pathname:null"
+  },
+  {
+    "index": 2469,
+    "content": "function a7({children:e}){const[t,n]=x.useState(\"EN\"),r=()=>{t===\"EN\"?(n(\"JP\"),window.localStorage.setItem(\"language\",\"JP\"),document.documentElement.classList.add(\"JP\")):(n(\"EN\"),window.localStorage.setItem(\"language\",\"EN\"),document.documentElement.classList.remove(\"JP\"))}"
+  },
+  {
+    "index": 2471,
+    "content": "i?(n(i),i===\"JP\"&&document.documentElement.classList.add(\"JP\")):window.matchMedia(\"(prefers-color-scheme: JP)\").matches&&(n(\"JP\"),document.documentElement.classList.add(\"JP\"))},[]),E.jsx(W2.Provider,{value:{language:t,toggleLanguage:r},children:e})}function Zo(){const e=x.useContext(W2)"
+  },
+  {
+    "index": 2473,
+    "content": "return e}const vC={title:{jp:\"こんにちは、リクです\",en:\"Hi, I'm Riku\"},subtitle:\"Fullstack Mobile & Web Developer \",description:{jp:`私は佐藤リク、日本出身のフルスタック開発者です。キャリアを前進させ、インスピレーションを与えるプロジェクトに参加することを目標としています。"
+  },
+  {
+    "index": 2477,
+    "content": "一緒にデジタルソリューションを形作り、未来を創造しましょう！`,en:`I'm Riku Sato, a fullstack developer from Japan with the goal of advancing my career and participating in inspiring projects."
+  },
+  {
+    "index": 2481,
+    "content": "Let's shape digital solutions together and shape the future!`},buttons:[{name:\"Projects\",label:{jp:\"私のプロジェクト\",en:\"My Projects\"},icon:s7,color:\"secondary-btn\"}],profilepicture:L6},S0=[{title:\"Infatica — Enterprise Proxy & Data Collection Solutions\",category:\"web\",description:\"Infatica is a scalable proxy and data intelligence platform offering over 20 million IPs across 195 countries, powering secure data collection, proxy management, and scraping automation tools. It provides residential, mobile, and datacenter proxies along with APIs and custom scraping services for advertising, SEO monitoring, e‑commerce pricing, and brand protection.\",description_EN:\"Infatica is a scalable proxy and data intelligence platform offering over 20 million IPs across 195 countries, powering secure data collection, proxy management, and scraping automation tools. It provides residential, mobile, and datacenter proxies along with APIs and custom scraping services for advertising, SEO monitoring, e‑commerce pricing, and brand protection.\",technologies:[{name:\"React\",icon:sr,color:\"#61DAFB\"},{name:\"Python\",icon:hc,color:\"#3776AB\"},{name:\"Go\",icon:c6,color:\"#00ADD8\"},{name:\"MongoDB\",icon:Xt,color:\"#449C45\"},{name:\"Redis\",icon:y6,color:\"#DC382D\"},{name:\"Prometheus\",icon:v6,color:\"#E6522C\"}],image:E6,deploymenturl:\"https://infatica.io/\",colors:{main:\"main-btn\",second:\"secondary-btn\",icon:\"white\",projectcolor:\"#1F2937\"}},{title:\"roboapply\",category:\"web\",description:\"Automated job application processing"
+  },
+  {
+    "index": 2483,
+    "content": "in this way the patient can have always handy these data.\",technologies:[{name:\"Kotlin\",icon:Vr,color:\"#7F52FF\"},{name:\"Swift\",icon:Fr,color:\"#FA7343\"},{name:\"Node.js\",icon:at,color:\"#339933\"},{name:\"REST Api\",icon:Wt},{name:\"Firebase\",icon:Yt,color:\"#FFCA28\"},{name:\"MongoDB\",icon:Xt,color:\"#449C45\"},{name:\"Cloud Hosting\",icon:jr,color:\"#1A73E8\"}],image:R6,playstoreurl:\"https://play.google.com/store/apps/details?id=com.sbmsistemi.dryeyefollowup\",playstoreicon:Zn,colors:{main:\"main-btn\",second:\"secondary-btn\",icon:\"white\",projectcolor:\"#9EC5FE\"}},{title:\"Health Tunnel\",category:\"mobile\",description:\"Healthtunnel is revolutionizing healthcare by making it more accessible and efficient. Our innovative platform integrates online and offline services to cater to the diverse needs of the Indian healthcare market. With over three years of expertise, we have established a strong user base through our Android and iOS app and website, specializing in weight loss, smart clinics, and comprehensive pharmacy and medical services.\",description_EN:\"Healthtunnel is revolutionizing healthcare by making it more accessible and efficient. Our innovative platform integrates online and offline services to cater to the diverse needs of the Indian healthcare market. With over three years of expertise, we have established a strong user base through our Android and iOS app and website, specializing in weight loss, smart clinics, and comprehensive pharmacy and medical services.\",technologies:[{name:\"Flu"
+  },
+  {
+    "index": 2484,
+    "content": "surprises are normal. I try to name trade-offs early — in writing, with options — so priorities stay shared across time zones. Honest notes about technical risk plus a clear “what happens next” beat silent heroics every time.\"}},{id:\"essay-quality\",kind:\"text\",textTheme:\"quality\",title:{jp:\"品質は、派手さより先に積み上げる\",en:\"Quality before flash\"},subtitle:{jp:\"保守性、エッジケース、体験の一貫性\",en:\"Maintainability, edge cases, and consistent UX\"},body:{jp:\"読み手のあるコード、予測可能な状態管理、失敗時の挙動、そしてアクセシビリティに近い配慮 —— 完成品の写真より、日々の細部に品質があります。レビューしやすさとテストしやすさを意識し、「あとで直す」を減らす設計を心がけています。\",en:\"Quality shows up in readable modules, predictable state and failure modes, and UX that still makes sense on bad networks. I bias toward review-friendly, test-friendly structures so “we’ll fix it later” does not become structural debt.\"}},{id:\"essay-speed\",kind:\"text\",textTheme:\"speed\",title:{jp:\"速さは、秩序があって初めて価値になる\",en:\"Speed that stays disciplined\"},subtitle:{jp:\"スコープの線引きと再利用で加速する\",en:\"Scope discipline, reuse, and crisp handoffs\"},body:{jp:\"速く返すことと雑に返すことは別です。MVP の境界を明示し、既存のパターンを再利用し、ブロッカーを即座にエスカレーションする —— この運用がスピードを生みます。クライアントには早いフィードバックループと短いデモで安心感を返すことを大切にしています。\",en:\"Fast feedback is not careless shipping. I keep MVP boundaries explicit, reuse proven patterns, and escalate blockers immediately. Short demo loops and predictable check-ins let stakeholders feel velocity without losing control.\"}}],EC={heading:{jp:\"家族と、歩いてきた時間\",en:\"Family and the years that shaped me\"},kicker:{jp:\"かけがえのない人たちへ、感謝を込めて\",en:\"Grateful for the people who anch"
+  },
+  {
+    "index": 2485,
+    "content": "ambition feels lighter when you learn beside people who cheer honestly.\"}},{id:\"fam-4\",image:J6,title:{jp:\"子どもたち、妻と私\",en:\"Our children, my wife, and me\"},story:{jp:\"ふたりの小さな手が握る未来は、私に責任の大きさと喜びの大きさを同時に教えてくれます。パートナーである妻と支え合いながら、家族というチームで日々を組み立てていく —— それが、画面の向こうのクライアントにも誠実でありたいと思う根っこになっています。\",en:\"Our children remind me how large responsibility can feel and how bright gratitude can be. Building days together with my partner — a family as a small, devoted team — is the emotional root of why I want to be trustworthy for clients, too: show up, commit, carry the load.\"}},{id:\"fam-5\",image:Z6,title:{jp:\"子どもたちと私\",en:\"My children and me\"},story:{jp:\"話を聞く時間、ふざけ合う時間、ちょっとした教えの時間 —— どれもかけがえのないカケラです。父としてそばにいることは、仕事での忍耐と創造性の訓練でもあると感じます。小さな歩みの隣を歩けることに、毎日感謝しています。\",en:\"Listening, laughing, teaching in miniature lessons — each fragment matters. Being a present father trains the same patience and imagination I lean on when shipping hard things professionally. I am grateful for every small step I get to walk beside them.\"}},{id:\"fam-6\",image:e7,title:{jp:\"妻と私\",en:\"My wife and me\"},story:{jp:\"人生の荒波でも晴天でも、そばで呼吸を合わせてくれる人です。夢を語り、現実を受け止め、次の地図を一緒に描いてくれるパートナーに、言い尽くせないほど感謝しています。これからの季節も、並んで歩いていきたいです。\",en:\"She meets storms and clear skies beside me — the person who helps me name dreams, absorb reality, and redraw the map together. I am unspeakably grateful for a partner who chooses the dailiness of love with me. I want every season ahead, still shoulder to shoulder.\"}}],bC={link:\"\",text:\"\"},PC=[],kC=[{jp:'\"ソ"
+  },
+  {
+    "index": 2488,
+    "content": "function h7({children:e}){const[t,n]=x.useState(\"Home\"),[r,i]=x.useState(0)"
+  },
+  {
+    "index": 2489,
+    "content": "return E.jsx(G2.Provider,{value:{activeSection:t,setActiveSection:n,timeOfLastClick:r,setTimeOfLastClick:i},children:e})}function K2(){const e=x.useContext(G2)"
+  },
+  {
+    "index": 2492,
+    "content": "function m7({children:e}){const[t,n]=x.useState(\"light\"),r=()=>{const i=t===\"light\"?\"dark\":\"light\""
+  },
+  {
+    "index": 2495,
+    "content": "n(s),document.documentElement.classList.add(s)},[]),E.jsx(Y2.Provider,{value:{theme:t,toggleTheme:r},children:e})}function gl(){const e=x.useContext(Y2)"
+  },
+  {
+    "index": 2498,
+    "content": "return E.jsx(N.Fragment,{children:E.jsxs(\"div\",{className:\"language-switch-container\",children:[E.jsx(\"input\",{className:\"tgl tgl-style\",id:\"toggle-language\",type:\"checkbox\",onChange:t,checked:e===\"EN\"}),E.jsx(\"label\",{className:\"tgl-btn\",htmlFor:\"toggle-language\",\"data-tg-off\":b0.language.jp,\"data-tg-on\":b0.language.en})]})})},g7=()=>{const{theme:e}=gl(),{language:t}=Zo(),[n,r]=x.useState(!1),{activeSection:i,setActiveSection:o,setTimeOfLastClick:s}=K2(),[a,l]=x.useState(!1)"
+  },
+  {
+    "index": 2503,
+    "content": "const c=({link:u,children:d,linkEn:h})=>{const[p,v]=x.useState(!1),y=p||h===i,S=y?\"transition-all duration-200 relative\":\"opacity-20 transition-all duration-700\",g=y&&E.jsx(\"span\",{className:\"text-[--orange] absolute -left-5 top-0 max-lg:hidden\",children:\"<\"}),f=y&&E.jsx(\"span\",{className:\"text-[--orange] absolute top-0 -right-10 max-lg:hidden\",children:\"/>\"})"
+  },
+  {
+    "index": 2504,
+    "content": "return E.jsx(Xy,{to:u,onMouseEnter:()=>v(!0),onMouseLeave:()=>v(!1),className:`relative ${S}`,\"aria-current\":\"page\",children:E.jsxs(\"span\",{children:[g,d,f]})})}"
+  },
+  {
+    "index": 2505,
+    "content": "return E.jsxs(N.Fragment,{children:[E.jsx(p7,{}),!a&&E.jsxs(\"nav\",{className:`max-lg:hidden flex-row flex justify-center items-center gap-14 xl:gap-20 font-semibold p-5 top-0 ${n&&!a?`sticky top-10 z-50 ml-auto mr-auto  w-max  px-16 py-5 transition-all ease-in-out duration-100 rounded-full border border-white border-opacity-40  bg-opacity-70 shadow-lg shadow-black/[0.03] backdrop-blur-[0.5rem] ${e===\"dark\"?\"bg-darkblue\":\"bg-white\"}`:\"\"}"
+  },
+  {
+    "index": 2506,
+    "content": "`,children:[E0.map((u,d)=>E.jsx(c,{link:u.hash,linkEn:u.en,children:u.en===i?E.jsxs(\"div\",{children:[E.jsx(\"span\",{className:\"text-[--orange] absolute -left-5 top-0\",children:\"<\"}),t===\"JP\"?u.jp:u.en]}):E.jsx(\"div\",{onClick:()=>{o(u.en),s(Date.now())},children:t===\"JP\"?u.jp:u.en})},d)),E.jsx(k0,{})]}),a&&E.jsxs(\"nav\",{className:` max-lg:flex w-[100vw] flex-row justify-between fixed bottom-0 left-0 z-50 bg-darkblue p-10  text-center items-center transition-all ease-in-out duration-100 rounded-t-3xl bg-opacity-100 shadow-lg shadow-black/[0.03] backdrop-blur-[0.5rem] ${e===\"dark\"?\"bg-darkblue\":\"bg-white\"}`,children:[E0.map((u,d)=>E.jsx(c,{link:u.hash,linkEn:u.en,children:u.en===i?E.jsx(\"div\",{className:\"text-[3.2rem] flex flex-col items-center\",children:E.jsx(u.icon,{})}):E.jsx(\"div\",{className:\"text-[2rem] flex flex-col items-center \",onClick:()=>{o(u.en),s(Date.now()),u.en===\"Home\"&&document.body.scrollIntoView({behavior:\"smooth\",block:\"start\"})},children:E.jsx(u.icon,{})})},d)),E.jsx(k0,{})]})]})},v7=({children:e})=>E.jsxs(\"div\",{className:\"z-10\",children:[E.jsx(g7,{}),e]}),y7=x.lazy(()=>Pt(()=>import(\"./ServiceStatus-27bc8374.js\"),[])),w7=()=>(Zo(),gl(),E.jsxs(\"footer\",{className:\"bg-darkblue flex justify-around items-center gap-10 p-10 max-lg:flex-col max-lg:pb-48 relative z-[1]\",children:[E.jsx(\"div\",{className:\"flex gap-10\",children:E.jsx(\"span\",{className:\"text-white text-4xl font-bold\",children:\"Let's build together awesome projects !!!\"})}),E.jsx(\"div\",{children:E.jsx("
+  },
+  {
+    "index": 2508,
+    "content": "return E.jsx(\"div\",{className:\"fixed right-10 bottom-5 z-50\",children:E.jsx(\"button\",{className:`shortcut-btn w-[4rem] h-[4rem] bg-opacity-80 backdrop-blur-[0.5rem] border border-white border-opacity-40 shadow-2xl rounded-full flex items-center justify-center hover:scale-[1.15] active:scale-105 transition-all dark:bg-gray-950 ${e===\"dark\"?\"bg-[--darkblue]\":\"bg-white\"}`,onClick:t,\"aria-label\":\"Switch Dark and Light\",children:e===\"light\"?E.jsx(S7,{}):E.jsx(x7,{})})})}const es=x.createContext({transformPagePoint:e=>e,isStatic:!1,reducedMotion:\"never\"}),vl=x.createContext({}),hf=x.createContext(null),yl=typeof document<\"u\",wl=yl?x.useLayoutEffect:x.useEffect,X2=x.createContext({strict:!1})"
+  },
+  {
+    "index": 2568,
+    "content": "ig(o,e.style,e),i.style={...o,...i.style}}return i}function Z7(e=!1){return(n,r,i,{latestValues:o},s)=>{const l=(vf(n)?J7:U7)(r,o,s,n),u={...K7(r,typeof n==\"string\",e),...l,ref:i},{children:d}=r,h=x.useMemo(()=>Me(d)?d.get():d,[d])"
+  },
+  {
+    "index": 2569,
+    "content": "return x.createElement(n,{...u,children:h})}}const Tf=e=>e.replace(/([a-z])([A-Z])/g,\"$1-$2\").toLowerCase()"
+  },
+  {
+    "index": 2686,
+    "content": "return{[e]:parseFloat(i),[t]:parseFloat(o),[n]:parseFloat(s),alpha:a!==void 0?parseFloat(a):1}},F8=e=>$n(0,255,e),wc={...Mr,transform:e=>Math.round(F8(e))},ur={test:kf(\"rgb\",\"red\"),parse:Ag(\"red\",\"green\",\"blue\"),transform:({red:e,green:t,blue:n,alpha:r=1})=>\"rgba(\"+wc.transform(e)+\", \"+wc.transform(t)+\", \"+wc.transform(n)+\", \"+go(mo.transform(r))+\")\"}"
+  },
+  {
+    "index": 2688,
+    "content": "return e.length>5?(t=e.substring(1,3),n=e.substring(3,5),r=e.substring(5,7),i=e.substring(7,9)):(t=e.substring(1,2),n=e.substring(2,3),r=e.substring(3,4),i=e.substring(4,5),t+=t,n+=n,r+=r,i+=i),{red:parseInt(t,16),green:parseInt(n,16),blue:parseInt(r,16),alpha:i?parseInt(i,16)/255:1}}const Uu={test:kf(\"#\"),parse:B8,transform:ur.transform},ei={test:kf(\"hsl\",\"hue\"),parse:Ag(\"hue\",\"saturation\",\"lightness\"),transform:({hue:e,saturation:t,lightness:n,alpha:r=1})=>\"hsla(\"+Math.round(e)+\", \"+Nt.transform(go(t))+\", \"+Nt.transform(go(n))+\", \"+go(mo.transform(r))+\")\"},ze={test:e=>ur.test(e)||Uu.test(e)||ei.test(e),parse:e=>ur.test(e)?ur.parse(e):ei.test(e)?ei.parse(e):Uu.parse(e),transform:e=>ns(e)?e:e.hasOwnProperty(\"red\")?ur.transform(e):ei.transform(e)},ae=(e,t,n)=>-n*e+n*t+e"
+  },
+  {
+    "index": 2693,
+    "content": "i=xc(l,a,e+1/3),o=xc(l,a,e),s=xc(l,a,e-1/3)}return{red:Math.round(i*255),green:Math.round(o*255),blue:Math.round(s*255),alpha:r}}const Sc=(e,t,n)=>{const r=e*e"
+  },
+  {
+    "index": 2700,
+    "content": "return isNaN(e)&&ns(e)&&(((t=e.match(Tl))===null||t===void 0?void 0:t.length)||0)+(((n=e.match(ng))===null||n===void 0?void 0:n.length)||0)>0}const Og={regex:j7,countKey:\"Vars\",token:\"${v}\",parse:de},Rg={regex:ng,countKey:\"Colors\",token:\"${c}\",parse:ze.parse},_g={regex:Tl,countKey:\"Numbers\",token:\"${n}\",parse:Mr.parse}"
+  },
+  {
+    "index": 2701,
+    "content": "function Tc(e,{regex:t,countKey:n,token:r,parse:i}){const o=e.tokenised.match(t)"
+  },
+  {
+    "index": 2793,
+    "content": "return t>=H0?1/0:t}const d9={decay:$0,inertia:$0,tween:$a,keyframes:$a,spring:$g}"
+  },
+  {
+    "index": 2853,
+    "content": "e.setWithVelocity(m.sample(f-zs).value,m.sample(f).value,zs)}S()},complete:()=>v.finish(),cancel:S}}function y9({keyframes:e,delay:t,onUpdate:n,onComplete:r}){const i=()=>(n&&n(e[e.length-1]),r&&r(),{time:0,speed:1,duration:0,play:de,pause:de,stop:de,then:o=>(o(),Promise.resolve()),cancel:de,complete:de})"
+  },
+  {
+    "index": 2878,
+    "content": "o[u]=Hg(t,a)}return o}function M9({when:e,delay:t,delayChildren:n,staggerChildren:r,staggerDirection:i,repeat:o,repeatType:s,repeatDelay:a,from:l,elapsed:c,...u}){return!!Object.keys(u).length}function Wg(e,t){return e[t]||e.default||e}const Mf=(e,t,n,r={})=>i=>{const o=Wg(r,e)||{},s=o.delay||r.delay||0"
+  },
+  {
+    "index": 2927,
+    "content": "const o=r?()=>Promise.all(Xg(e,r,n)):()=>Promise.resolve(),s=e.variantChildren&&e.variantChildren.size?(l=0)=>{const{delayChildren:c=0,staggerChildren:u,staggerDirection:d}=i"
+  },
+  {
+    "index": 2928,
+    "content": "return $9(e,t,c+l,u,d,n)}:()=>Promise.resolve(),{when:a}=i"
+  },
+  {
+    "index": 3377,
+    "content": "this.valueSubscriptions.set(t,()=>{i(),o()})}sortNodePosition(t){return!this.current||!this.sortInstanceNodePosition||this.type!==t.type?0:this.sortInstanceNodePosition(this.current,t.current)}loadFeatures({children:t,...n},r,i,o){let s,a"
+  },
+  {
+    "index": 3507,
+    "content": "return E.jsxs(\"div\",{style:a,className:\"relative\",children:[E.jsx(\"div\",{className:\"flex justify-end mb-10 \",style:{height:s==null?void 0:s.heights[0],...l},children:E.jsx(\"div\",{className:\"h-full\",style:{...o,borderRightWidth:n,borderBottomWidth:n,width:c==null?void 0:c.widths[0]}})}),E.jsx(\"div\",{className:\"flex justify-end -mt-10\",style:{height:s==null?void 0:s.heights[1]},children:E.jsx(\"div\",{className:\"h-full\",style:{...o,borderLeftWidth:n,width:c==null?void 0:c.widths[1]}})})]})},sS=\"/assets/bannerbg-cef79174.webp\",mn=({onClick:e,label:t,link:n,value:r,iconSVG:i,buttoncolor:o,buttonhovercolor:s,type:a,elementType:l})=>{const c={onClick:e,type:a,className:`text-white drop-shadow-2xl border-none py-4 px-8 rounded-lg text-[1.6rem] transition-all duration-200 flex flex-row gap-4 justify-center items-center cursor-pointer ${o} ${s} max-lg:text-3xl max-lg:py-8 max-lg:px-16 max-lg:rounded-xl"
+  },
+  {
+    "index": 3509,
+    "content": "return l===\"input\"?E.jsx(\"input\",{...c,value:r}):E.jsx(B2,{to:n||\"\",className:\"no-underline\",children:E.jsxs(\"button\",{...c,children:[i?E.jsx(i,{className:\"w-max h-10\"}):E.jsx(\"img\",{src:o||\"\",alt:`${t}-icon`,className:`bg-[${o||\"\"}] w-16 `}),t]})})},aS=(e,t,n)=>{const r=t-e"
+  },
+  {
+    "index": 3511,
+    "content": "function lS({children:e,baseVelocity:t=100}){const[n,r]=x.useState(!1),i=Ll(0),{scrollY:o}=v3(),s=_x(o),a=g3(s,{damping:50,stiffness:400}),l=Rp(a,[0,1e3],[0,5],{clamp:!1}),c=Rp(i,d=>`${aS(-20,-45,d)}%`),u=x.useRef(1)"
+  },
+  {
+    "index": 3514,
+    "content": "return window.addEventListener(\"resize\",d),d(),()=>{window.removeEventListener(\"resize\",d)}},[]),E.jsx(\"div\",{className:\" overflow-hidden whitespace-nowrap flex flex-nowrap m-0\",children:E.jsx(h3.div,{className:\"font-semibold text-9xl flex whitespace-nowrap flex-nowrap\",style:{x:c},children:n?E.jsxs(E.Fragment,{children:[E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e})]}):E.jsxs(E.Fragment,{children:[E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"block mr-12 text-black\",children:e}),E.jsx(\"p\",{className:\"bl"
+  },
+  {
+    "index": 3515,
+    "content": "return E.jsx(E.Fragment,{children:E.jsx(\"div\",{className:\"bg-[--lightblue] h-[4.8vh] -rotate-3 flex justify-center items-center scale-110 relative z-[1] w-full min-[1921px]:h-[3.3vh]\",children:E.jsx(lS,{baseVelocity:-2,children:E.jsxs(\"span\",{children:[E.jsx(\"span\",{className:\"text-[--orange]\",children:\"<\"}),e===\"JP\"?T0.content.jp:T0.content.en,E.jsx(\"span\",{className:\"text-[--orange]\",children:\"/>\"})]})})})})}function Fp(e){return e!==null&&typeof e==\"object\"&&\"constructor\"in e&&e.constructor===Object}function zf(e,t){e===void 0&&(e={}),t===void 0&&(t={}),Object.keys(t).forEach(n=>{typeof e[n]>\"u\"?e[n]=t[n]:Fp(t[n])&&Fp(e[n])&&Object.keys(t[n]).length>0&&zf(e[n],t[n])})}const y3={body:{},addEventListener(){},removeEventListener(){},activeElement:{blur(){},nodeName:\"\"},querySelector(){return null},querySelectorAll(){return[]},getElementById(){return null},createEvent(){return{initEvent(){}}},createElement(){return{children:[],childNodes:[],style:{},setAttribute(){},getElementsByTagName(){return[]}}},createElementNS(){return{}},importNode(){return null},location:{hash:\"\",host:\"\",hostname:\"\",href:\"\",origin:\"\",pathname:\"\",protocol:\"\",search:\"\"}}"
+  },
+  {
+    "index": 3517,
+    "content": "return zf(e,y3),e}const uS={document:y3,navigator:{userAgent:\"\"},location:{hash:\"\",host:\"\",hostname:\"\",href:\"\",origin:\"\",pathname:\"\",protocol:\"\",search:\"\"},history:{replaceState(){},pushState(){},go(){},back(){}},CustomEvent:function(){return this},addEventListener(){},removeEventListener(){},getComputedStyle(){return{getPropertyValue(){return\"\"}}},Image(){},Date(){},screen:{},setTimeout(){},clearTimeout(){},matchMedia(){return{}},requestAnimationFrame(e){return typeof setTimeout>\"u\"?(e(),null):setTimeout(e,0)},cancelAnimationFrame(e){typeof setTimeout>\"u\"||clearTimeout(e)}}"
+  },
+  {
+    "index": 3598,
+    "content": "n({observer:!1,observeParents:!1,observeSlideChildren:!1}),r(\"init\",l),r(\"destroy\",c)}var bS={on(e,t,n){const r=this"
+  },
+  {
+    "index": 4011,
+    "content": "n.allowSlideNext===!0&&(e.allowSlideNext=!e.isLocked),n.allowSlidePrev===!0&&(e.allowSlidePrev=!e.isLocked),t&&t!==e.isLocked&&(e.isEnd=!1),t!==e.isLocked&&e.emit(e.isLocked?\"lock\":\"unlock\")}var kT={checkOverflow:PT},od={init:!0,direction:\"horizontal\",oneWayMovement:!1,touchEventsTarget:\"wrapper\",initialSlide:0,speed:300,cssMode:!1,updateOnWindowResize:!0,resizeObserver:!0,nested:!1,createElements:!1,enabled:!0,focusableElements:\"input, select, option, textarea, button, video, label\",width:null,height:null,preventInteractionOnTransition:!1,userAgent:null,url:null,edgeSwipeDetection:!1,edgeSwipeThreshold:20,autoHeight:!1,setWrapperSize:!1,virtualTranslate:!1,effect:\"slide\",breakpoints:void 0,breakpointsBase:\"window\",spaceBetween:0,slidesPerView:1,slidesPerGroup:1,slidesPerGroupSkip:0,slidesPerGroupAuto:!1,centeredSlides:!1,centeredSlidesBounds:!1,slidesOffsetBefore:0,slidesOffsetAfter:0,normalizeSlideIndex:!0,centerInsufficientSlides:!1,watchOverflow:!0,roundLengths:!1,touchRatio:1,touchAngle:45,simulateTouch:!0,shortSwipes:!0,longSwipes:!0,longSwipesRatio:.5,longSwipesMs:300,followFinger:!0,allowTouchMove:!0,threshold:5,touchMoveStopPropagation:!1,touchStartPreventDefault:!0,touchStartForcePreventDefault:!1,touchReleaseOnEdges:!1,uniqueNavElements:!0,resistance:!0,resistanceRatio:.85,watchSlidesProgress:!1,grabCursor:!1,preventClicks:!0,preventClicksPropagation:!0,slideToClickedSlide:!1,loop:!1,loopedSlides:null,loopPreventsSliding:!0,rewind:!1,allowSlidePrev:!0,allowSlideNex"
+  },
+  {
+    "index": 4127,
+    "content": "return c.map((u,d)=>N.cloneElement(u,{swiper:e,style:i,key:`slide-${d}`}))}function So(e,t){return typeof window>\"u\"?x.useEffect(e,t):x.useLayoutEffect(e,t)}const Up=x.createContext(null),jT=x.createContext(null),sd=x.forwardRef(function(e,t){let{className:n,tag:r=\"div\",wrapperTag:i=\"div\",children:o,onSwiper:s,...a}=e===void 0?{}:e,l=!1"
+  },
+  {
+    "index": 4142,
+    "content": "const ad=x.forwardRef(function(e,t){let{tag:n=\"div\",children:r,className:i=\"\",swiper:o,zoom:s,lazy:a,virtualIndex:l,swiperSlideIndex:c,...u}=e===void 0?{}:e"
+  },
+  {
+    "index": 4293,
+    "content": "return function(s){let{children:a,position:l,preventExitTransition:c,done:u,nodeRef:d,isIn:h}=s"
+  },
+  {
+    "index": 4347,
+    "content": "return N.createElement(\"div\",{role:\"progressbar\",\"aria-hidden\":p?\"true\":\"false\",\"aria-label\":\"notification timer\",className:S,style:v,[l&&c>=1?\"onTransitionEnd\":\"onAnimationEnd\"]:l&&c<1?null:()=>{d&&r()}})}const KT=e=>{const{isRunning:t,preventExitTransition:n,toastRef:r,eventHandlers:i}=WT(e),{closeButton:o,children:s,autoClose:a,onClick:l,type:c,hideProgressBar:u,closeToast:d,transition:h,position:p,className:v,style:y,bodyClassName:S,bodyStyle:g,progressClassName:f,progressStyle:m,updateId:w,role:T,progress:k,rtl:C,toastId:b,deleteToast:P,isIn:R,isLoading:L,iconOut:M,closeOnClick:O,theme:A}=e,j=kn(\"Toastify__toast\",`Toastify__toast-theme--${A}`,`Toastify__toast--${c}`,{\"Toastify__toast--rtl\":C},{\"Toastify__toast--close-on-click\":O}),U=$e(v)?v({rtl:C,position:p,type:c,defaultClassName:j}):kn(j,v),B=!!k||!a,_={closeToast:d,type:c,theme:A}"
+  },
+  {
+    "index": 4589,
+    "content": "const $E=({id:e,className:t,classNameArrow:n,variant:r=\"dark\",anchorId:i,anchorSelect:o,place:s=\"top\",offset:a=10,events:l=[\"hover\"],openOnClick:c=!1,positionStrategy:u=\"absolute\",middlewares:d,wrapper:h,delayShow:p=0,delayHide:v=0,float:y=!1,hidden:S=!1,noArrow:g=!1,clickable:f=!1,closeOnEsc:m=!1,closeOnScroll:w=!1,closeOnResize:T=!1,style:k,position:C,afterShow:b,afterHide:P,content:R,contentWrapperRef:L,isOpen:M,setIsOpen:O,activeAnchor:A,setActiveAnchor:j,border:U,opacity:B,arrowColor:_})=>{const z=x.useRef(null),F=x.useRef(null),$=x.useRef(null),K=x.useRef(null),[Ve,Oe]=x.useState(s),[rt,we]=x.useState({}),[it,Or]=x.useState({}),[Re,Ft]=x.useState(!1),[Ge,Bt]=x.useState(!1),un=x.useRef(!1),Li=x.useRef(null),{anchorRefs:Ai,setActiveAnchor:ls}=W3(e),Rr=x.useRef(!1),[dn,Mi]=x.useState([]),qn=x.useRef(!1),_r=c||l.includes(\"click\")"
+  },
+  {
+    "index": 4636,
+    "content": "return Ge?N.createElement(h,{id:e,role:\"tooltip\",className:nh(\"react-tooltip\",NE,Dc.tooltip,Dc[r],t,`react-tooltip__place-${Ve}`,{\"react-tooltip__show\":zi,[BE]:zi,[jE]:u===\"fixed\",[FE]:f}),style:{...k,...rt,opacity:B!==void 0&&zi?B:void 0},ref:z},R,N.createElement(h,{className:nh(\"react-tooltip-arrow\",DE,Dc.arrow,n,{[VE]:g}),style:{...it,background:_?`linear-gradient(to right bottom, transparent 50%, ${_} 50%)`:void 0},ref:F})):null},HE=({content:e})=>N.createElement(\"span\",{dangerouslySetInnerHTML:{__html:e}}),UE=({id:e,anchorId:t,anchorSelect:n,content:r,html:i,render:o,className:s,classNameArrow:a,variant:l=\"dark\",place:c=\"top\",offset:u=10,wrapper:d=\"div\",children:h=null,events:p=[\"hover\"],openOnClick:v=!1,positionStrategy:y=\"absolute\",middlewares:S,delayShow:g=0,delayHide:f=0,float:m=!1,hidden:w=!1,noArrow:T=!1,clickable:k=!1,closeOnEsc:C=!1,closeOnScroll:b=!1,closeOnResize:P=!1,style:R,position:L,isOpen:M,disableStyleInjection:O=!1,border:A,opacity:j,arrowColor:U,setIsOpen:B,afterShow:_,afterHide:z})=>{const[F,$]=x.useState(r),[K,Ve]=x.useState(i),[Oe,rt]=x.useState(c),[we,it]=x.useState(l),[Or,Re]=x.useState(u),[Ft,Ge]=x.useState(g),[Bt,un]=x.useState(f),[Li,Ai]=x.useState(m),[ls,Rr]=x.useState(w),[dn,Mi]=x.useState(d),[qn,_r]=x.useState(p),[kt,zr]=x.useState(y),[fn,cs]=x.useState(null),Oi=x.useRef(O),{anchorRefs:us,activeAnchor:ds}=W3(e),Ri=V=>V==null?void 0:V.getAttributeNames().reduce((Y,D)=>{var X"
+  },
+  {
+    "index": 4642,
+    "content": "zr((X=D)!==null&&X!==void 0?X:y)},\"delay-show\":D=>{Ge(D===null?g:Number(D))},\"delay-hide\":D=>{un(D===null?f:Number(D))},float:D=>{Ai(D===null?m:D===\"true\")},hidden:D=>{Rr(D===null?w:D===\"true\")}}"
+  },
+  {
+    "index": 4661,
+    "content": "const zi={id:e,anchorId:t,anchorSelect:n,className:s,classNameArrow:a,content:Qn,contentWrapperRef:pn,place:Oe,variant:we,offset:Or,wrapper:dn,events:qn,openOnClick:v,positionStrategy:kt,middlewares:S,delayShow:Ft,delayHide:Bt,float:Li,hidden:ls,noArrow:T,clickable:k,closeOnEsc:C,closeOnScroll:b,closeOnResize:P,style:R,position:L,isOpen:M,border:A,opacity:j,arrowColor:U,setIsOpen:B,afterShow:_,afterHide:z,activeAnchor:fn,setActiveAnchor:V=>cs(V)}"
+  },
+  {
+    "index": 4711,
+    "content": "return E.jsxs(N.Fragment,{children:[E.jsxs(\"section\",{className:\" skill-banner relative overflow-x-clip h-100% w-full flex flex-col gap-2 \",id:\"projects\",ref:e,children:[E.jsx(ld,{className:\"w-max text-3xl block p-3 \",position:\"bottom-center\",autoClose:5e3,hideProgressBar:!1,newestOnTop:!1,closeOnClick:!0,rtl:!1,pauseOnFocusLoss:!0,draggable:!0,pauseOnHover:!0,theme:\"light\"}),E.jsx(\"div\",{className:\"quote-outer-container bg-[--darkblue] -rotate-3 flex justify-center items-center scale-110 pt-32 pb-32 max-lg:pt-16 max-lg:pb-16 max-lg:-ml-44 max-lg:-mr-44 max-lg:scale-100 \",style:{backgroundImage:`url(${sS})`,backgroundPosition:\"center\",backgroundSize:\"cover\",backgroundRepeat:\"no-repeat\"},children:E.jsxs(\"div\",{className:\"title-container flex flex-col gap-6 mb-24 rotate-3 justify-between items-center max-lg:w-[100vw]\",children:[E.jsxs(\"div\",{ref:n,style:{textAlign:\"center\"},children:[E.jsxs(\"p\",{className:\"text-[--white] mt-16 mb-6\",children:[E.jsx(\"span\",{className:\"text-[--orange]\",children:\"<\"}),t===\"JP\"?\"プロジェクト\":\"Projects\",E.jsx(\"span\",{className:\"text-[--orange]\",children:\"/>\"})]}),E.jsx(\"h2\",{className:\"text-[--white] mb-16\",children:t===\"JP\"?\"私のプロジェクト\":\"My Projects\"})]}),E.jsx(\"h3\",{className:\"text-[--white] mb-6 text-center\",children:t===\"JP\"?\"モバイル\":\"Mobile\"}),E.jsxs(\"div\",{className:\"relative w-[60vw] max-lg:hidden min-[1921px]:px-96\",children:[E.jsx(sd,{onSwiper:c=>r.current=c,effect:\"cards\",grabCursor:!0,modules:[Kp,Gp,Wp],className:\" w-full\",loop:!0,autoplay:{delay:"
+  },
+  {
+    "index": 4713,
+    "content": "return(c=r.current)==null?void 0:c.slidePrev()},className:\"absolute left-[-20rem] top-1/2 -translate-y-1/2 z-10 w-16 h-16 rounded-full bg-transparent text-[--white] flex items-center justify-center cursor-pointer hover:text-orange transition border-2 border-[--lightblue] hover:border-orange\",children:E.jsx(w0,{className:\"w-9 h-9\"})}),E.jsx(\"button\",{\"aria-label\":\"Next mobile project\",onClick:()=>{var c"
+  },
+  {
+    "index": 4714,
+    "content": "return(c=r.current)==null?void 0:c.slideNext()},className:\"absolute right-[-20rem] top-1/2 -translate-y-1/2 z-10 w-16 h-16 rounded-full bg-transparent text-[--white] flex items-center justify-center cursor-pointer hover:text-orange transition border-2 border-[--lightblue] hover:border-orange\",children:E.jsx(x0,{className:\"w-9 h-9\"})})]}),s.map((c,u)=>E.jsxs(\"article\",{className:\"bg-darkblue flex flex-col gap-10 w-[80%] h-full  border-lightblue border-[0.4rem] p-8 rounded-xl mb-10 min-[1024px]:hidden max-lg:w-[90%]\",children:[E.jsx(\"h2\",{className:\"text-white\",children:c.title}),E.jsx(\"img\",{src:c.image,alt:c.image,className:\"h-[35vh] w-full object-cover object-top rounded-3xl\"}),E.jsx(\"div\",{className:\"buttons flex gap-10 max-lg:flex-col\",children:c.appstoreurl||c.playstoreurl?E.jsxs(E.Fragment,{children:[c.appstoreurl&&E.jsx(mn,{label:\"App Store\",link:c.appstoreurl,iconSVG:typeof c.appstoreicon==\"function\"?c.appstoreicon:void 0,buttoncolor:c.colors.main,iconcolor:c.colors.icon}),c.playstoreurl&&E.jsx(mn,{label:\"Play Store\",link:c.playstoreurl,iconSVG:typeof c.playstoreicon==\"function\"?c.playstoreicon:void 0,buttoncolor:c.colors.main,iconcolor:c.colors.icon})]}):c.deploymenturl?E.jsx(mn,{label:\"Live Demo\",link:c.deploymenturl,iconSVG:typeof c.deploymenticon==\"function\"?c.deploymenticon:Os,buttoncolor:c.colors.main,iconcolor:c.colors.icon}):null}),E.jsx(\"p\",{className:\"text-white  max-lg:text-4xl\",children:t===\"JP\"?c.description:c.description_EN}),E.jsxs(\"div\",{className:\"tech"
+  },
+  {
+    "index": 4716,
+    "content": "return(c=i.current)==null?void 0:c.slidePrev()},className:\"absolute left-[-20rem] top-1/2 -translate-y-1/2 z-10 w-16 h-16 rounded-full bg-transparent text-[--white] flex items-center justify-center cursor-pointer hover:text-orange transition border-2 border-[--lightblue] hover:border-orange\",children:E.jsx(w0,{className:\"w-9 h-9\"})}),E.jsx(\"button\",{\"aria-label\":\"Next web project\",onClick:()=>{var c"
+  },
+  {
+    "index": 4717,
+    "content": "return(c=i.current)==null?void 0:c.slideNext()},className:\"absolute right-[-20rem] top-1/2 -translate-y-1/2 z-10 w-16 h-16 rounded-full bg-transparent text-[--white] flex items-center justify-center cursor-pointer hover:text-orange transition border-2 border-[--lightblue] hover:border-orange\",children:E.jsx(x0,{className:\"w-9 h-9\"})})]}),o.map((c,u)=>E.jsxs(\"article\",{className:\"bg-darkblue flex flex-col gap-10 w-[80%] h-full  border-lightblue border-[0.4rem] p-8 rounded-xl mb-10 min-[1024px]:hidden max-lg:w-[90%]\",children:[E.jsx(\"h2\",{className:\"text-white\",children:c.title}),E.jsx(\"img\",{src:c.image,alt:c.image,className:\"h-[35vh] w-full object-cover object-top rounded-3xl\"}),E.jsx(\"div\",{className:\"buttons flex gap-10 max-lg:flex-col\",children:c.deploymenturl?E.jsx(mn,{label:\"Live Demo\",link:c.deploymenturl,iconSVG:typeof c.deploymenticon==\"function\"?c.deploymenticon:Os,buttoncolor:c.colors.main,iconcolor:c.colors.icon}):null}),E.jsx(\"p\",{className:\"text-white  max-lg:text-4xl\",children:t===\"JP\"?c.description:c.description_EN}),E.jsxs(\"div\",{className:\"technologies\",children:[E.jsx(\"h3\",{className:\"text-white\",children:t===\"JP\"?\"技術\":\"Technologies\"}),E.jsx(\"div\",{className:\"grid grid-cols-3 gap-10 p-4\",children:c.technologies.map((d,h)=>E.jsx(\"div\",{className:\"flex justify-center items-center\",\"data-tooltip-id\":\"my-tooltip\",\"data-tooltip-content\":d.name,children:a(d)},h))})]})]},u))]})}),E.jsx(cS,{})]}),E.jsx(UE,{place:\"top\",id:\"my-tooltip\",style:{fontSize:\"1.5rem\",backgro"
+  },
+  {
+    "index": 4720,
+    "content": "return E.jsx(E.Fragment,{children:E.jsxs(v7,{children:[E.jsx(T7,{}),E.jsxs(\"header\",{className:\"h-screen\",children:[E.jsx(oS,{position:\"left\",color:\"orange\",height:10,smoothness:!0}),E.jsxs(x.Suspense,{fallback:E.jsx(\"div\",{children:\"Loading...\"}),children:[E.jsx(tC,{}),E.jsx(iC,{}),E.jsx(eC,{})]})]}),E.jsx(\"main\",{className:\"relative\",children:E.jsxs(x.Suspense,{fallback:E.jsx(\"div\",{children:\"Loading...\"}),children:[E.jsx(ch,{style:\"withBG\",quoteIndex:0,containerType:\"quote\"}),E.jsx(Dr,{thickness:\"0.25rem\",direction:\"outer-right-to-inner-left\",color:\"lightblue\",height:\"small\",dividerStyle:\"solid\"}),E.jsx(nC,{}),E.jsx(Dr,{thickness:\"0.25rem\",direction:\"inner-right-to-middle\",color:\"lightblue\",height:\"middle\",dividerStyle:\"solid\"}),E.jsx(ch,{style:\"noBG\",quoteIndex:1,containerType:\"statement\"}),E.jsx(Dr,{thickness:\"0.25rem\",direction:\"middle\",color:\"lightblue\",height:\"extraLarge\",dividerStyle:\"solid\"}),E.jsx(JE,{}),E.jsx(Dr,{thickness:\"0.25rem\",direction:\"middle\",color:\"lightblue\",height:\"large\",dividerStyle:\"solid\"}),E.jsx(ZE,{}),E.jsx(Dr,{thickness:\"0.25rem\",direction:\"middle-to-inner-right\",color:\"lightblue\",height:\"middle\",dividerStyle:\"solid\"}),E.jsx(sC,{}),E.jsxs(\"div\",{className:\"relative -mt-10\",children:[E.jsx(oC,{opacity:\"opacity-30\",scale:\"scale-y-100\",position:\"-top-24\"}),E.jsx(Dr,{thickness:\"0.25rem\",direction:\"middle-to-inner-right\",color:\"lightblue\",height:\"middle\",dividerStyle:\"solid\"}),E.jsx(rC,{})]}),null]})}),E.jsx(w7,{})]})})}"
+  },
+  {
+    "index": 4724,
+    "content": "return e!=null&&e.trim()?e.split(\",\").map(t=>t.trim()).filter(Boolean):[]}const G3={title:\"Riku Sato — Fullstack Mobile & Web Developer | Portfolio\",description:\"Riku Sato, a fullstack mobile and web developer from Japan, showcases projects built with React, Node.js, and modern mobile stacks.\"},cC={title:\"Site notice — Riku Sato\",description:\"Legal site notice (Impressum) for Riku Sato’s portfolio.\"},uC={title:\"Privacy policy — Riku Sato\",description:\"Privacy policy and data protection information for Riku Sato’s portfolio and contact forms.\"},dC={\"/\":G3,\"/imprint\":cC,\"/privacy\":uC},fC=(e,t)=>{const n={\"@context\":\"https://schema.org\",\"@type\":\"Person\",name:\"Riku Sato\",url:e||void 0,jobTitle:\"Fullstack Mobile & Web Developer\",image:e?`${e}/og.jpg`:void 0}"
+  },
+  {
+    "index": 4726,
+    "content": "return E.jsxs(Jv,{prioritizeSeoTags:!0,children:[E.jsx(\"title\",{children:t.title}),E.jsx(\"meta\",{name:\"description\",content:t.description}),E.jsx(\"link\",{rel:\"canonical\",href:r}),E.jsx(\"meta\",{name:\"robots\",content:\"index, follow\"}),E.jsx(\"meta\",{property:\"og:type\",content:\"website\"}),E.jsx(\"meta\",{property:\"og:site_name\",content:\"Riku Sato — Portfolio\"}),E.jsx(\"meta\",{property:\"og:title\",content:t.title}),E.jsx(\"meta\",{property:\"og:description\",content:t.description}),E.jsx(\"meta\",{property:\"og:url\",content:r}),E.jsx(\"meta\",{property:\"og:image\",content:o}),E.jsx(\"meta\",{name:\"twitter:card\",content:\"summary_large_image\"}),E.jsx(\"meta\",{name:\"twitter:title\",content:t.title}),E.jsx(\"meta\",{name:\"twitter:description\",content:t.description}),E.jsx(\"meta\",{name:\"twitter:image\",content:o}),n?E.jsx(\"script\",{type:\"application/ld+json\",children:fC(n.replace(/\\/$/,\"\"),i)}):null]})}"
+  },
+  {
+    "index": 4727,
+    "content": "function hC(){return E.jsx(A2,{children:E.jsxs(Gy,{children:[E.jsx(pC,{}),E.jsx(m7,{children:E.jsx(a7,{children:E.jsx(h7,{children:E.jsxs(Fy,{children:[E.jsx(ra,{path:\"/\",element:E.jsx(Vc,{})}),E.jsx(ra,{path:\"/imprint\",element:E.jsx(Vc,{})}),E.jsx(ra,{path:\"/privacy\",element:E.jsx(Vc,{})})]})})})})]})})}Bc.createRoot(document.getElementById(\"root\")).render(E.jsx(N.StrictMode,{children:E.jsx(hC,{})}))"
+  }
+]

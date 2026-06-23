@@ -1,0 +1,315 @@
+.about-scene {
+  min-height: 76rem;
+  overflow: hidden;
+  background-position: center center !important;
+}
+
+.about-overlay {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+  box-shadow:
+    inset 0 0 110px rgba(0, 0, 0, 0.68),
+    inset 0 -70px 150px rgba(0, 0, 0, 0.68),
+    inset 0 80px 150px rgba(12, 18, 32, 0.58) !important;
+}
+
+.about-layout {
+  min-height: 76rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13rem clamp(2rem, 5vw, 9rem) 6.5rem;
+}
+
+.about-content {
+  width: min(114rem, 62vw);
+  margin-left: 2rem;
+  align-items: stretch;
+}
+
+.about-heading {
+  margin-bottom: 16rem;
+  text-align: right;
+}
+
+.about-kicker {
+  font-family: poppins-semibold, Poppins, sans-serif;
+  font-size: 2rem;
+  line-height: 1.15;
+  letter-spacing: 0;
+}
+
+.about-title {
+  font-family: poppins-black, Poppins, sans-serif;
+  margin-top: 1.4rem;
+  font-size: 3rem;
+  line-height: 1.12;
+}
+
+.about-slider {
+  padding-bottom: 7.2rem;
+}
+
+.about-card {
+  min-height: 27.7rem;
+  gap: 3.8rem;
+  padding: 5.4rem 5.4rem 4.8rem;
+  border-width: 0.4rem;
+  border-radius: 0.8rem;
+}
+
+.about-card-head {
+  gap: 2rem;
+}
+
+.about-icon-wrap {
+  width: 4.8rem;
+  height: 4.8rem;
+  flex: 0 0 4.8rem;
+}
+
+.about-lucide-icon,
+.about-img-icon {
+  width: 4.6rem;
+  height: 4.6rem;
+}
+
+.about-card-title {
+  font-family: poppins-bold, Poppins, sans-serif;
+  color: var(--white);
+  font-size: 3rem;
+  line-height: 1.15;
+}
+
+.about-code-row {
+  gap: 3.4rem;
+  align-items: stretch;
+}
+
+.about-code-tags {
+  gap: 1.2rem;
+  margin-top: -0.2rem;
+  margin-bottom: -0.2rem;
+  flex: 0 0 auto;
+}
+
+.about-code-tags p {
+  font-family: poppins-semibold, Poppins, sans-serif;
+  color: var(--white);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.about-code-line-wrap {
+  width: 0.5rem;
+  height: 100%;
+  min-height: 3.4rem;
+}
+
+.about-code-line {
+  width: 0.25rem;
+  height: 100%;
+}
+
+.about-description {
+  display: flex;
+  align-items: center;
+}
+
+.about-description-text {
+  font-family: poppins-semibold, Poppins, sans-serif;
+  font-size: 2.4rem;
+  line-height: 1.08;
+}
+
+.about-progress {
+  right: -5.2rem;
+  bottom: 0;
+  width: 6rem;
+  height: 6rem;
+  font-size: 2rem;
+}
+
+.about-avatar-button {
+  right: 2.2rem;
+  top: 30rem;
+  width: 3.6rem;
+  height: 3.6rem;
+  box-shadow: 0 0 14px rgba(157, 170, 242, 0.42);
+}
+
+.about-avatar-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(250, 115, 67, 0.72);
+}
+
+.about-upwork-bubble {
+  right: 2rem;
+  top: 34.8rem;
+  width: 28rem;
+  padding: 1.2rem;
+}
+
+.about-upwork-text {
+  font-family: poppins-semibold, Poppins, sans-serif;
+  font-size: 1.1rem;
+}
+
+.about-upwork-actions {
+  margin-top: 0.8rem;
+}
+
+.about-upwork-link {
+  font-family: poppins-bold, Poppins, sans-serif;
+  padding: 0.55rem 1rem;
+  font-size: 0.85rem;
+}
+
+.about-upwork-icon {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+.about-me .swiper-pagination {
+  bottom: 1rem !important;
+}
+
+.about-me .swiper-pagination-bullet {
+  width: 1rem;
+  height: 1rem;
+}
+
+@media (max-width: 1280px) {
+  .about-content {
+    width: min(96rem, 74vw);
+    margin-left: 3rem;
+  }
+
+  .about-heading {
+    margin-bottom: 11rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .about-scene,
+  .about-layout {
+    min-height: 72rem;
+  }
+
+  .about-layout {
+    padding: 12rem 2rem 5rem;
+  }
+
+  .about-content {
+    width: min(68rem, 100%);
+    margin-left: 0;
+  }
+
+  .about-heading {
+    margin-bottom: 7rem;
+    text-align: center;
+  }
+
+  .about-kicker {
+    font-size: 1.7rem;
+  }
+
+  .about-title {
+    font-size: 2.5rem;
+  }
+
+  .about-card {
+    min-height: 29rem;
+    padding: 3.2rem;
+    gap: 3rem;
+  }
+
+  .about-card-head {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .about-card-title {
+    font-size: 2.5rem;
+  }
+
+  .about-code-row {
+    flex-direction: column;
+    gap: 2.2rem;
+  }
+
+  .about-code-tags {
+    flex-direction: row;
+    justify-content: center;
+    margin: 0;
+  }
+
+  .about-code-line-wrap {
+    width: 10rem;
+    height: 0.4rem;
+    min-height: 0.4rem;
+  }
+
+  .about-code-line {
+    width: 100%;
+    height: 0.25rem;
+  }
+
+  .about-description-text {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .about-progress {
+    right: 0;
+    width: 5rem;
+    height: 5rem;
+    font-size: 1.7rem;
+  }
+
+  .about-avatar-button {
+    top: 12rem;
+    right: 2rem;
+  }
+
+  .about-upwork-bubble {
+    top: 16.5rem;
+    right: 2rem;
+    width: min(28rem, calc(100vw - 4rem));
+  }
+}
+
+@media (max-width: 640px) {
+  .about-layout {
+    padding: 11rem 1.4rem 4rem;
+  }
+
+  .about-heading {
+    margin-bottom: 4rem;
+  }
+
+  .about-title {
+    font-size: 2.15rem;
+  }
+
+  .about-card {
+    padding: 2.4rem 2rem;
+    min-height: 34rem;
+  }
+
+  .about-card-head {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .about-card-title {
+    font-size: 2.25rem;
+  }
+
+  .about-description-text {
+    font-size: 1.8rem;
+  }
+
+  .about-progress {
+    bottom: 0.2rem;
+  }
+}

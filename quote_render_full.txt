@@ -1,0 +1,13 @@
+
+
+// --- STATEMENT 840 ---
+r.appendChild(l),s=!0}const u=document.createElement("span")
+
+// --- STATEMENT 841 ---
+u.textContent=o,u.style.display="inline",u.style.opacity="0",n.to(u,{opacity:1,duration:.1,ease:"power2.out"},"-=0.05"),(t=r.lastChild)==null||t.appendChild(u)}V.create({trigger:r,start:"top 80%",end:"bottom 20%",onEnter:()=>{n.play()},onLeave:()=>{n.pause()},onEnterBack:()=>{n.play()},onLeaveBack:()=>{n.pause()}})}},[a,e])}const ql=({style:a,quoteIndex:e,containerType:r})=>{const{language:t}=Yo(),i=t==="JP"?$n[e].jp:$n[e].en
+
+// --- STATEMENT 842 ---
+return Wl(`.${r}-container h2`),a==="withBG"?It.jsx(no.Fragment,{children:It.jsx("section",{className:"quote-banner relative overflow-x-clip z-[1]",children:It.jsx("div",{className:"quote-outer-container bg-[--darkblue] h-[50vh] -rotate-3 flex justify-center items-center scale-110 max-lg:h-full min-[1921px]:px-96",style:{backgroundImage:`url(${_u})`,backgroundPosition:"center",backgroundSize:"cover",backgroundRepeat:"no-repeat"},children:It.jsxs("div",{className:"quote-container rotate-3 flex items-center flex-col justify-center p-56 max-lg:p-20 ",children:[It.jsx("h2",{className:"text-[--white] text-center text-8xl mb-20 mt-20 max-lg:text-[3rem] max-lg:mb-10 max-lg:leading-tight",children:i}),It.jsx("p",{className:"text-[--grey]",children:$n[0].author})]})})})}):It.jsx(no.Fragment,{children:It.jsx("section",{className:"quote-banner relative overflow-x-clip min-[1921px]:px-96",children:It.jsx("div",{className:"h-[50vh] -rotate-3 flex justify-center items-center scale-110",children:It.jsx("div",{className:"statement-container rotate-3 flex items-center flex-col justify-center p-56 max-lg:p-20",children:It.jsx("h2",{className:"text-[--black] text-center text-9xl mb-20 mt-20 max-lg:text-[3rem] max-lg:mb-10 max-lg:leading-tight",children:i})})})})})}
+
+// --- STATEMENT 843 ---
+export{ql as default}

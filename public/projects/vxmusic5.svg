@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 667" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e0f16" />
+      <stop offset="100%" stop-color="#050609" />
+    </linearGradient>
+    <linearGradient id="playlist1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff9900" />
+      <stop offset="100%" stop-color="#ff5e62" />
+    </linearGradient>
+    <linearGradient id="playlist2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a7bd5" />
+      <stop offset="100%" stop-color="#3a6073" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="375" height="667" fill="url(#bgGrad)" />
+
+  <!-- Header -->
+  <g transform="translate(16, 20)">
+    <!-- Drop down selector -->
+    <text x="0" y="22" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="24" font-weight="900">Library</text>
+    <path d="M100 12 L106 18 L112 12" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  </g>
+
+  <!-- Filter chips -->
+  <g transform="translate(16, 65)">
+    <rect x="0" y="0" width="80" height="28" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.1" />
+    <text x="40" y="18" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="11" text-anchor="middle">Playlists</text>
+
+    <rect x="88" y="0" width="68" height="28" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.1" />
+    <text x="122" y="18" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="11" text-anchor="middle">Albums</text>
+
+    <rect x="164" y="0" width="68" height="28" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.1" />
+    <text x="198" y="18" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="11" text-anchor="middle">Songs</text>
+
+    <rect x="240" y="0" width="68" height="28" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.1" />
+    <text x="274" y="18" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="11" text-anchor="middle">Artists</text>
+  </g>
+
+  <!-- Recent activity sorting option -->
+  <g transform="translate(16, 115)">
+    <text x="0" y="15" fill="#aaaaaa" font-family="'Poppins', sans-serif" font-size="12">Recent activity</text>
+    <!-- List/Grid toggler -->
+    <rect x="320" y="2" width="16" height="12" rx="1" stroke="#aaaaaa" stroke-width="1.5" fill="none" />
+    <line x1="320" y1="8" x2="336" y2="8" stroke="#aaaaaa" stroke-width="1.5" />
+  </g>
+
+  <!-- Playlists Grid -->
+  <g transform="translate(16, 150)">
+    <!-- Playlist Item 1 -->
+    <g transform="translate(0, 0)">
+      <rect width="160" height="160" rx="8" fill="url(#playlist1)" />
+      <!-- Big Play overlay on hover style -->
+      <circle cx="80" cy="80" r="22" fill="#000000" fill-opacity="0.3" />
+      <path d="M75 72 L90 80 L75 88 Z" fill="#ffffff" />
+      <text x="0" y="180" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="13" font-weight="bold">Liked Songs</text>
+      <text x="0" y="196" fill="#aaaaaa" font-family="'Poppins', sans-serif" font-size="11">Auto-playlist • 286 songs</text>
+    </g>
+
+    <!-- Playlist Item 2 -->
+    <g transform="translate(178, 0)">
+      <rect width="160" height="160" rx="8" fill="url(#playlist2)" />
+      <text x="0" y="180" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="13" font-weight="bold">Workout Mix</text>
+      <text x="0" y="196" fill="#aaaaaa" font-family="'Poppins', sans-serif" font-size="11">Created by you • 42 songs</text>
+    </g>
+
+    <!-- Playlist Item 3 -->
+    <g transform="translate(0, 220)">
+      <!-- Add new playlist button -->
+      <rect width="160" height="160" rx="8" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.08" stroke-dasharray="6 6" />
+      <line x1="80" y1="65" x2="80" y2="95" stroke="#ffffff" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round" />
+      <line x1="65" y1="80" x2="95" y2="80" stroke="#ffffff" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round" />
+      <text x="0" y="180" fill="#ffffff" font-family="'Poppins', sans-serif" font-size="13" font-weight="bold">New playlist</text>
+    </g>
+  </g>
+
+  <!-- Navigation Bar -->
+  <g transform="translate(0, 607)">
+    <rect width="375" height="60" fill="#08090d" />
+    <line x1="0" y1="0" x2="375" y2="0" stroke="#ffffff" stroke-opacity="0.08" />
+
+    <!-- Home Tab -->
+    <g transform="translate(0, 0)">
+      <path d="M62.5 14 L52.5 22 L52.5 29 L57.5 29 L57.5 25 L67.5 25 L67.5 29 L72.5 29 L72.5 22 Z" fill="#888888" />
+      <text x="62.5" y="47" fill="#888888" font-family="'Poppins', sans-serif" font-size="10" text-anchor="middle">Home</text>
+    </g>
+
+    <!-- Explore Tab -->
+    <g transform="translate(125, 0)">
+      <circle cx="62.5" cy="22" r="8" stroke="#888888" stroke-width="2" fill="none" />
+      <line x1="62.5" y1="14" x2="62.5" y2="30" stroke="#888888" stroke-width="1.5" />
+      <line x1="54.5" y1="22" x2="70.5" y2="22" stroke="#888888" stroke-width="1.5" />
+      <text x="62.5" y="47" fill="#888888" font-family="'Poppins', sans-serif" font-size="10" text-anchor="middle">Explore</text>
+    </g>
+
+    <!-- Library Tab (Active) -->
+    <g transform="translate(250, 0)">
+      <rect x="40" y="10" width="45" height="24" rx="12" fill="#ff003c" fill-opacity="0.15" />
+      <rect x="52.5" y="14" width="20" height="14" rx="2" stroke="#ff003c" stroke-width="2" fill="none" />
+      <line x1="57.5" y1="18" x2="67.5" y2="18" stroke="#ff003c" stroke-width="2" />
+      <text x="62.5" y="47" fill="#ff003c" font-family="'Poppins', sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Library</text>
+    </g>
+  </g>
+</svg>

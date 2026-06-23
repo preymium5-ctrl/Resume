@@ -1,0 +1,55 @@
+
+
+// --- STATEMENT 3495 ---
+const l=Lc.get(t)
+
+// --- STATEMENT 3496 ---
+if(!l||(l.delete(o),l.size))return
+
+// --- STATEMENT 3497 ---
+const c=qi.get(t)
+
+// --- STATEMENT 3498 ---
+qi.delete(t),c&&(Dp(t).removeEventListener("scroll",c),(a=jp.get(t))===null||a===void 0||a(),window.removeEventListener("resize",c))}}function Vp(e,t){yg(!!(!t||t.current))}const rS=()=>({scrollX:Tt(0),scrollY:Tt(0),scrollXProgress:Tt(0),scrollYProgress:Tt(0)})
+
+// --- STATEMENT 3499 ---
+function v3({container:e,target:t,layoutEffect:n=!0,...r}={}){const i=El(rS)
+
+// --- STATEMENT 3500 ---
+return(n?wl:x.useEffect)(()=>(Vp("target",t),Vp("container",e),nS(({x:s,y:a})=>{i.scrollX.set(s.current),i.scrollXProgress.set(s.progress),i.scrollY.set(a.current),i.scrollYProgress.set(a.progress)},{...r,container:(e==null?void 0:e.current)||void 0,target:(t==null?void 0:t.current)||void 0})),[e,t,JSON.stringify(r.offset)]),i}function iS(e){const t=x.useRef(0),{isStatic:n}=x.useContext(es)
+
+// --- STATEMENT 3501 ---
+x.useEffect(()=>{if(n)return
+
+// --- STATEMENT 3502 ---
+const r=({timestamp:i,delta:o})=>{t.current||(t.current=i),e(i-t.current,o)}
+
+// --- STATEMENT 3503 ---
+return J.update(r,!0),()=>mt(r)},[e])}const oS=({position:e,color:t,height:n,smoothness:r})=>{const{scrollYProgress:i}=v3(),[o,s]=x.useState(e),a=g3(i,{stiffness:100,damping:30,restDelta:.001})
+
+// --- STATEMENT 3504 ---
+x.useEffect(()=>{e==="left"?s("0%"):e==="center"?s("50%"):e==="right"&&s("100%")},[e])
+
+// --- STATEMENT 3505 ---
+const l=r?{scaleX:a}:{scaleX:i}
+
+// --- STATEMENT 3506 ---
+return E.jsx(h3.div,{className:"fixed top-0 left-0 right-0 z-50 ",style:{...l,height:n,backgroundColor:`var(--${t})`,originX:o}})},Dr=({direction:e,color:t,thickness:n,height:r,dividerStyle:i})=>{const o={borderColor:`var(--${t})`,borderStyle:`${i}`},s=u7[r],a=c7[e],l=d7[e],c=f7[e]
+
+// --- STATEMENT 3507 ---
+return E.jsxs("div",{style:a,className:"relative",children:[E.jsx("div",{className:"flex justify-end mb-10 ",style:{height:s==null?void 0:s.heights[0],...l},children:E.jsx("div",{className:"h-full",style:{...o,borderRightWidth:n,borderBottomWidth:n,width:c==null?void 0:c.widths[0]}})}),E.jsx("div",{className:"flex justify-end -mt-10",style:{height:s==null?void 0:s.heights[1]},children:E.jsx("div",{className:"h-full",style:{...o,borderLeftWidth:n,width:c==null?void 0:c.widths[1]}})})]})},sS="/assets/bannerbg-cef79174.webp",mn=({onClick:e,label:t,link:n,value:r,iconSVG:i,buttoncolor:o,buttonhovercolor:s,type:a,elementType:l})=>{const c={onClick:e,type:a,className:`text-white drop-shadow-2xl border-none py-4 px-8 rounded-lg text-[1.6rem] transition-all duration-200 flex flex-row gap-4 justify-center items-center cursor-pointer ${o} ${s} max-lg:text-3xl max-lg:py-8 max-lg:px-16 max-lg:rounded-xl
+
+// --- STATEMENT 3508 ---
+shadow-xl hover:scale-100 hover:-translate-y-2 hover:drop-shadow-xl transition-all duration-200 w-max`}
+
+// --- STATEMENT 3509 ---
+return l==="input"?E.jsx("input",{...c,value:r}):E.jsx(B2,{to:n||"",className:"no-underline",children:E.jsxs("button",{...c,children:[i?E.jsx(i,{className:"w-max h-10"}):E.jsx("img",{src:o||"",alt:`${t}-icon`,className:`bg-[${o||""}] w-16 `}),t]})})},aS=(e,t,n)=>{const r=t-e
+
+// --- STATEMENT 3510 ---
+return((n-e)%r+r)%r+e}
+
+// --- STATEMENT 3511 ---
+function lS({children:e,baseVelocity:t=100}){const[n,r]=x.useState(!1),i=Ll(0),{scrollY:o}=v3(),s=_x(o),a=g3(s,{damping:50,stiffness:400}),l=Rp(a,[0,1e3],[0,5],{clamp:!1}),c=Rp(i,d=>`${aS(-20,-45,d)}%`),u=x.useRef(1)
+
+// --- STATEMENT 3512 ---
+return iS((d,h)=>{let p=u.current*t*(h/1e3)
